@@ -1,0 +1,36 @@
+name: cashkada
+description: cashkada demo wallet app
+publish_to: none
+version: 1.0.0
+
+environment:
+  sdk: ">=3.10.0 <4.0.0"
+  flutter: ">=3.38.1"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.0
+  mobile_scanner: ^7.5.1
+  path_provider: ^2.1.6
+  qr_flutter: ^4.1.0
+  share_plus: ^13.3.1
+  shared_preferences: ^2.2.0
+
+dev_dependencies:
+  flutter_launcher_icons: ^0.14.4
+  flutter_lints: ^6.0.0
+  flutter_test:
+    sdk: flutter
+
+flutter_launcher_icons:
+  android: true
+  image_path: assets/images/cashkada_launcher_icon.png
+  adaptive_icon_background: "#FFFFFF"
+  adaptive_icon_foreground: assets/images/cashkada_adaptive_foreground.png
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/cashkada_logo.png
+    - assets/images/cashkada_mark.png

@@ -1,0 +1,4 @@
+# Stop browsers from downloading settings and database files
+<FilesMatch "(^\.env|\.sql$)">
+    Require all denied
+</FilesMatch>
